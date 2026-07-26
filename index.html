@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Moon Coffee | کافه</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- Loading -->
+
+<div class="loader">
+
+<div class="cup">
+☕
+</div>
+
+<h2>
+درحال ورود به منو کافه {بهار نارنج}
+</h2>
+
+<p>
+آماده تجربه‌ای خاص باشید
+</p>
+
+</div>
+
+
+
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+☕کافه {بهار نارنج}
+</div>
+
+
+<nav>
+
+<div class="cart" onclick="openCart()">
+
+🛒 سفارش‌ها:
+
+<span id="cart-count">
+0
+</span>
+
+</div>
+
+
+<a href="#">
+خانه
+</a>
+
+
+<a href="#menu">
+منو
+</a>
+
+
+<a href="#about">
+درباره ما
+</a>
+
+
+<a href="#contact">
+ارتباط
+</a>
+
+
+<a href="#order">
+ثبت سفارش ☕
+</a>
+
+
+</nav>
+
+</header>
+
+
+
+
+
+<!-- Hero -->
+
+
+<section class="hero">
+
+
+<div class="hero-text">
+
+
+<h1>
+طعم یک لحظه آرامش
+</h1>
+
+
+<p>
+به کافه بهار نارنج خوش امدید
+<br>
+جایی برای قهوه،  بستنی ، آرامش و خاطره
+</p>
+
+
+<button onclick="document.getElementById('menu').scrollIntoView()">
+مشاهده منو ☕
+</button>
+
+
+</div>
+
+
+
+<div class="hero-image">
+
+<img src="images/cafe.jpg" alt="Moon Coffee">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Menu -->
+
+
+<section id="menu">
+
+
+<h2>
+منوی ویژه کافه
+</h2>
+
+
+<img class="menu-image" src="images/menu.jpg" alt="Menu">
+
+
+<div class="categories">
+
+
+<div class="categories">
+
+<button onclick="filterMenu('همه')">
+همه
+</button>
+
+
+<button onclick="filterMenu('شیک')">
+🥤 شیک
+</button>
+
+
+<button onclick="filterMenu('بستنی')">
+🍨 بستنی
+</button>
+
+
+<button onclick="filterMenu('نوشیدنی')">
+🍹 نوشیدنی
+</button>
+
+
+<button onclick="filterMenu('وافل')">
+🧇 وافل
+</button>
+
+
+<button onclick="filterMenu('ذرت')">
+🌽 ذرت
+</button>
+
+</div>
+
+</div>
+
+
+
+<div class="cards" id="menu-list">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- About -->
+
+
+<section id="about">
+
+
+<h2>
+دربارهBahare Narenj Café
+</h2>
+
+
+<p>
+
+ما فقط نوشیدنی سرو نمی‌کنیم؛
+
+ما یک تجربه آرام و متفاوت می‌سازیم.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- Contact -->
+
+
+<section id="contact">
+
+
+<h2>
+ارتباط با ما
+</h2>
+
+
+<p>
+📍 گنبد کاووس  {دریاچه مصنوعی}
+</p>
+
+
+<p>
+☎{-----------}
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- Order -->
+
+
+<section id="order" class="order-section">
+
+
+<h2>
+ثبت سفارش ☕
+</h2>
+
+
+
+<div class="order-form">
+
+
+<input id="customerName" placeholder="نام شما">
+
+
+<input id="tableNumber" placeholder="شماره میز">
+
+
+<textarea id="note" placeholder="توضیحات سفارش"></textarea>
+
+
+
+<button onclick="sendOrder()">
+
+ثبت سفارش نهایی
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- Cart Box -->
+
+<div id="cart-box" class="cart-box">
+
+
+<h2>
+🛒 سفارش شما
+</h2>
+
+
+<div id="cart-items">
+
+</div>
+
+
+<h3>
+مبلغ کل:
+<span id="total-price">
+0
+</span>
+تومان
+</h3>
+
+
+<button onclick="closeCart()">
+بستن
+</button>
+
+
+</div>
+
+
+<script src="menu.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
